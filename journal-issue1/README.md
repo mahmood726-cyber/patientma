@@ -7,5 +7,5 @@ Nothing here is peer reviewed or accepted. All drafting and review so far was by
 ## 07-cv-trial-outcomes
 - **Status:** REVISED, not gate-passed
 - **Done:** Cross-sectional text analysis redone; second-coder protocol ready (SECOND_CODER.md).
-- **Open:** No human has coded any record: two human coders needed. Several references in the OLDER draft in this repo could not be found: do not reuse them.
+- **Open:** No human has coded any record: two human coders needed. An AI check could not find several references in the OLDER draft in this repo: verify before reusing any.
 
