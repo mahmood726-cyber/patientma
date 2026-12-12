@@ -1,4 +1,4 @@
-"""Round 2 post hoc analysis (10 December 2026): which listed concepts drive each condition's share.
+"""Post hoc analysis (10 December 2026; counting rule corrected 12 December 2026): which listed concepts drive each condition's share.
 
 Does not change the main analysis or the term list. Output: data/posthoc2.json.
 For each condition and each patient-important concept: trials with a title matching the concept ("n_any") and
@@ -36,8 +36,9 @@ def main():
             mine = {h for h in hits if h[0] == c}
             for h in mine:
                 any_c[h] += 1
-            if len(hits) == 1:
-                sole_c[next(iter(hits))] += 1 if next(iter(hits))[0] == c else 0
+            if len({n for _, n in hits}) == 1:  # one concept by name, even if two conditions list it
+                for h in mine:
+                    sole_c[h] += 1
             if hits:
                 counted[c] += 1
     out = {}
@@ -48,8 +49,20 @@ def main():
                 out[c]["concepts"][name] = {"n_any": k, "pct_any": round(100 * k / n_cond[c], 1),
                                             "n_sole": sole_c[(cc, name)],
                                             "pct_sole": round(100 * sole_c[(cc, name)] / n_cond[c], 1)}
+    by_name = Counter()  # distinct trials counted on one concept only, pooled by concept name
+    for t in trials:
+        r = records[t["nct_id"]]
+        titles = split(r["primary_outcomes"]) + split(r["secondary_outcomes"])
+        names = {name for c in t["conditions"].split("|") for name, _cat, pats in PATTERNS[c]["core"]
+                 if any(p.search(m) for p in pats for m in titles)}
+        if len(names) == 1:
+            by_name[next(iter(names))] += 1
+    out["sole_by_concept_name"] = dict(by_name.most_common())
     (D / "posthoc2.json").write_text(json.dumps(out, indent=1, ensure_ascii=False))
     for c, v in out.items():
+        if c == "sole_by_concept_name":
+            print(c, v)
+            continue
         print(c, v["n"], v["counted"])
         for name, d in v["concepts"].items():
             print("   ", name, d)

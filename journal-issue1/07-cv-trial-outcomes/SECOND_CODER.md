@@ -1,14 +1,13 @@
-# Second-coder protocol: independent human validation of the outcome-term search
+# Protocol for independent human coding of the outcome-term search
 
-For the owner. Nothing in this file has been done yet. No human has coded any record of this study. The only
-labels that exist (data/handcheck_ai_labels.json) were made by one AI system and are not validation.
-This file is the plan and the sheet needed to close the one open blocker in REVIEW.md. It is not part of the manuscript.
+Not yet carried out. No human has coded any record of this study. The only labels that exist
+(data/handcheck_ai_labels.json) were made by one AI system and are not validation.
 
 ## What exists now (do not overstate it)
 
 | Item | Who did it | Status |
 |---|---|---|
-| Outcome term list (code/original/shared/comet_outcomes.json) | Written for an earlier exploratory version of the project; owner to state who compiled it and whether AI helped | no consensus process, no patient input |
+| Outcome term list (code/original/shared/comet_outcomes.json) | Compiled for an earlier exploratory version of the project [OWNER TO CONFIRM: who compiled it and whether AI helped] | no consensus process, no patient input |
 | Condition rules and word-boundary matching | Author with AI assistance | disclosed in the paper |
 | Sample A labels (100 analysed trials) | One AI system (Claude) | single reader, no human check, not blinded to the rubric it was given |
 | Samples B (not-assessed, 100 + 100) | The same AI system | single reader |
@@ -17,7 +16,7 @@ This file is the plan and the sheet needed to close the one open blocker in REVI
 ## What the human coders will do
 
 Two people who did not write the term list, working separately, without seeing each other's answers or the matcher's result.
-Ideally one clinician (cardiology) and one methodologist. Neither should be the owner or the AI.
+Ideally one clinician (cardiology) and one methodologist. Neither should be an author of the study or an AI system.
 
 Files:
 - `data/second_coder_sheet_blank.csv` is the sheet. Each coder works on **their own copy** and fills only their own columns
@@ -35,7 +34,7 @@ Files:
    however worded (list below). Read titles only, as the matcher does. Do not infer from the trial's purpose.
 3. `concepts_found_list`: the concepts you counted, separated by semicolons.
 4. `counted_only_on_setting_0_1`: 1 if the only reason you said yes is wording that names the setting or procedure rather than
-   an outcome (for example "30 days after PCI", "patients undergoing CABG"); 0 otherwise. This answers REVIEW.md major comment 5.
+   an outcome (for example "30 days after PCI", "patients undergoing CABG"); 0 otherwise.
 5. `notes`: anything unclear, in a few words.
 
 ### Concept list (the list under test; do not add to it)
@@ -60,7 +59,7 @@ trials score 0. Doubtful wording: score what the words say and note it; do not g
    the change down with the date before coding the rest and report it.
 2. Code rows 1 to 380 independently. Record the time taken per 100 rows.
 3. Lock both sheets (save read-only, record a checksum). Only then compute agreement and open the key.
-4. Resolve every disagreement by discussion; a third person (not the owner) decides if they cannot agree. Record the consensus in
+4. Resolve every disagreement by discussion; a third person (not an author) decides if they cannot agree. Record the consensus in
    `consensus_concept_present_0_1`. Keep the original two columns untouched.
 
 ## Analysis to prespecify before the key is opened
@@ -79,7 +78,7 @@ trials score 0. Doubtful wording: score what the words say and note it; do not g
 
 - Freeze the term list before opening the key. If the list is revised afterwards, the 400 coded trials are a development sample;
   report them as such and validate the revised list on a **new** random draw (change the seed, document it).
-- Do not let the AI that helped to write the code label these trials or inspect the key before the coders have finished.
+- Do not let an AI system that helped to write the code label these trials or inspect the key before the coders have finished.
 - Report both coders' roles, qualifications and any conflict of interest in the paper. Add them to Declarations as named authors or acknowledged contributors, as appropriate [OWNER TO CONFIRM].
 - Report all results, including those that make the matcher look worse.
 - Optional extra (not drawn): a second sheet of 100 not-assessed trials, to estimate the share with a missed eligible condition by human coding.

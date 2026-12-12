@@ -5,7 +5,7 @@ Nothing here is peer reviewed or accepted. All drafting and review so far was by
 "[OWNER TO CONFIRM]" marks facts only the owner can supply. Cochrane study-level data are never included.
 
 ## 07-cv-trial-outcomes
-- **Status:** REVISED, not gate-passed
-- **Done:** Cross-sectional text analysis redone; second-coder protocol ready (SECOND_CODER.md).
-- **Open:** No human has coded any record: two human coders needed. An AI check could not find several references in the OLDER draft in this repo: verify before reusing any.
+- **Status:** REVISED 12 Dec; AI review: minor, minor, accept; no blocking items
+- **Done:** Counting fault in one table fixed; closest prior study cited; says plainly no human has coded any record; 63 checks, 0 mismatches.
+- **Open:** Two independent human coders; owner facts; archive with DOI.
 

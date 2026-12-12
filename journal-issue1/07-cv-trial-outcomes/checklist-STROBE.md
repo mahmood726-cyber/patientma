@@ -13,7 +13,7 @@ Unit of analysis is a trial registration, so participant items are read as recor
 | 6a | Eligibility and selection | Methods, Eligibility and denominator | Met |
 | 7 | Variables defined | Methods, Outcome terms; Outcomes and subgroups; Table 1 | Met |
 | 8 | Data sources and measurement | Methods, Data source; Outcome terms | Met |
-| 9 | Efforts to address bias | Sensitivity analyses; Sample check; Who coded what; Table 7 | Partly: single AI coder, no human validation; protocol for two human coders supplied (SECOND_CODER.md), not carried out |
+| 9 | Efforts to address bias | Sensitivity analyses; Sample check; Who coded what; Table 7 | Partly: single AI coder, no human validation; protocol for two human coders supplied, not carried out |
 | 10 | Study size | Study flow; Figure 1 | Met: all records returned by the queries; no sample-size calculation |
 | 11 | Quantitative variables | Outcomes and subgroups | Met (start-year groups) |
 | 12a | Statistical methods, confounding | Outcomes and subgroups | Met: descriptive only; no adjustment |
@@ -38,5 +38,3 @@ Unit of analysis is a trial registration, so participant items are read as recor
 | 22 | Funding | Declarations | Outstanding: owner to confirm |
 
 Not applicable items: 6b (matching), 14c (follow-up), 16c. Also reported: competing interests (author is an editor of the journal; independent handling), data availability, code availability, AI use (Declarations).
-
-Round 2 (10 December 2026): items 1b, 9, 12d, 17 and 19 updated for the added "Who coded what" subsection, Table 7 and the single-coder limitation. The abstract carries design, non-prespecification and the unvalidated status. Status of items 9, 14b and 22 is unchanged in substance: they cannot be completed without the owner or human coders.
