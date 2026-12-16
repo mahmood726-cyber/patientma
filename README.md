@@ -41,3 +41,13 @@ Runs the pytest suite across all pilots (167 tests at last sync).
 Each pilot directory contains its `analyze_*.py` engine, a `test_*.py` suite,
 and an offline `dashboard.html` / `index.html`. The HTML dashboards are fully
 self-contained (no external CDN).
+
+<!-- journal-issue1:start -->
+## Journal paper(s) from this project
+
+This project has journal paper work in [journal-issue1/](journal-issue1/README.md). Read it before starting new analysis or writing. Nothing is peer reviewed or accepted. Status on 16 December 2026:
+
+- `07-cv-trial-outcomes`: REVISED 12 Dec; AI review: minor, minor, accept; no blocking items
+
+Portfolio target: 40 papers at PMC flagship quality.
+<!-- journal-issue1:end -->
